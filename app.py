@@ -20,7 +20,7 @@ def api_new_game():
     difficulty = request.args.get("difficulty", "beginner")
     rows = int(request.args.get("rows", 9))
     cols = int(request.args.get("cols", 9))
-    mines = int(request.args.get("mines", 11))
+    mines = int(request.args.get("mines", 10))
 
     session_id = str(uuid.uuid4())
     game = MinesweeperGame(difficulty=difficulty, rows=rows, cols=cols, mines=mines)
