@@ -17,7 +17,7 @@
 // ==============================================================================
 
 class LocalDiscreteMathEngine {
-  constructor(rows = 9, cols = 9, totalMines = 11, difficulty = 'beginner') {
+  constructor(rows = 9, cols = 9, totalMines = 10, difficulty = 'beginner') {
     this.rows = rows;
     this.cols = cols;
     this.totalMines = totalMines;
